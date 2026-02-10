@@ -1,0 +1,38 @@
+body,
+#root {
+    width: 100%;
+    height: 100%;
+}
+.App {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+    height: 100%;
+    overflow-x: hidden;
+}
+.Desktop {
+    width: 100%;
+    height: calc(100vh - 65px);
+    background: #008282;
+    padding: 8px;
+}
+.Icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4;
+    align-items: center;
+    font-size: 12;
+    color: white;
+    width: 80px;
+    height: 80px;
+}
+.window {
+    width: fit-content;
+    height: auto;
+}
+.aboutitemSubtitle {
+    padding-left: 10px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}

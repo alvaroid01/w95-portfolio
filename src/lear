@@ -1,0 +1,15 @@
+import './App.css';
+function App() {
+    return (
+    <div className='navbar'>
+      <ul>
+      <li>Home<>>
+      <li>Entries</li>
+      </ul>
+    </div>
+
+    )
+
+}
+
+export default App;

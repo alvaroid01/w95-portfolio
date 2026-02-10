@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import React, { useCallback, useRef, useState } from 'react';
 import WindowUI from './Window';
@@ -35,7 +36,7 @@ const DesktopUI = () => {
 
     const nextIdRef = useRef(3);
 
-    const handleOpenWindow = useCallback((id: number, title: string) => {
+    const handleOpenWindow = useCallback((_id: number, title: string) => {
         const screenX = (window as any).viewport.segments[0].width / 2;
         const screenY = (window as any).viewport.segments[0].height / 2;
         console.log('Wuindoww', window, (window as any).viewport.segments[0].width / 2);

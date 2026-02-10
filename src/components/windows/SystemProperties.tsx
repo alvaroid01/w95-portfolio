@@ -1,5 +1,6 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import React, { useState } from 'react';
-import { Checkbox, GroupBox, NumberInput, Tab, TabBody, Tabs, Window, WindowContent, WindowHeader } from 'react95';
+import { Tab, TabBody, Tabs } from 'react95';
 
 const SystemProperties = () => {
     const [state, setState] = useState({
@@ -55,7 +56,7 @@ const SystemProperties = () => {
                         })}
                     </div>
                 )}
-                {activeTab === 2 && <div>{JSON.stringify(navigator.usb)}</div>}
+                {activeTab === 2 && <div>{JSON.stringify(navigator)}</div>}
             </TabBody>
         </>
     );
